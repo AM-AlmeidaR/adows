@@ -308,6 +308,26 @@ h1 {
     border-radius: 8px;
 }
 
+@keyframes crecer-proyecto {
+  from {
+    transform: scale(0.5);
+  }
+
+  to {
+    transform: scale(1);
+  }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .welding-projects__image {
+      animation: crecer-proyecto linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 70%;
+    }
+  }
+}
+
 @media (min-width: 768px) {
   .welding-projects__image {
     width: min(100%, 500px);
