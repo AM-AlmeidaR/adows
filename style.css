@@ -11,6 +11,10 @@
   box-sizing: border-box;
 }
 
+img {
+  border-radius: 8px;
+}
+
 body {
   min-height: 100vh;
   margin: 0;
@@ -299,7 +303,6 @@ h1 {
     display: block;
     width: min(100%, 300px);
     margin: 10px auto;
-    padding: 1rem;
     height: auto;
     justify-self: center;
     box-shadow:
